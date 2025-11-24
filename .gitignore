@@ -1,0 +1,68 @@
+# Python (Backend)
+backend/__pycache__/
+backend/*.py[cod]
+backend/*$py.class
+backend/*.so
+backend/.Python
+backend/env/
+backend/venv/
+backend/ENV/
+backend/build/
+backend/dist/
+backend/*.egg-info/
+backend/uploads/
+backend/temp_audio.wav
+backend/*.wav
+backend/*.mp4
+backend/*.avi
+backend/*.mov
+backend/*.mkv
+backend/output_*.mp4
+backend/.pytest_cache/
+backend/.coverage
+backend/htmlcov/
+
+# Node.js (Frontend)
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+frontend/lerna-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.code-workspace
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+frontend/.env
+
+# Logs
+*.log
+logs/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Model cache
+.cache/
+huggingface/
+
+# Temporary files
+*.tmp
+*.temp

@@ -1,0 +1,8 @@
+torch
+transformers
+accelerate
+datasets
+fastapi
+uvicorn
+python-multipart
+ffmpeg-python
