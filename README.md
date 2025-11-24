@@ -37,7 +37,7 @@ scoop install ffmpeg
 
 ```bash
 git clone <your-repo-url>
-cd AudioTranscribing
+cd SubtitleStudio
 ```
 
 ### 2. Backend Setup
